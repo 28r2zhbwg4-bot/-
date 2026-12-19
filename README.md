@@ -2,7 +2,7 @@
 
 코치·튜터·컨설턴트의 롱폼 영상 1편을 숏폼 3편으로 재가공해 무료 샘플로 보내드리는 숏폼 콘텐츠 대행 '훅다발'의 공개 랜딩 페이지입니다.
 
-- 라이브: https://28r2zhbwg4-bot.github.io/hookdabal/
+- 라이브: https://28r2zhbwg4-bot.github.io/-/
 - 프레임워크: Next.js 16 (App Router) + React 19 + Tailwind 4 + shadcn UI
 - 호스팅: GitHub Pages (정적 export, 서버 없음) — `.github/workflows/deploy.yml` 이 `main` 브랜치 푸시마다 `out/`을 배포합니다.
 
@@ -24,8 +24,8 @@ npm test
 정적 빌드(배포와 동일한 조건):
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/hookdabal \
-NEXT_PUBLIC_APP_URL=https://28r2zhbwg4-bot.github.io/hookdabal \
+NEXT_PUBLIC_BASE_PATH=/- \
+NEXT_PUBLIC_APP_URL=https://28r2zhbwg4-bot.github.io/- \
 SKIP_ENV_VALIDATION=1 POLSIA_STATIC_CHECK=1 SEO_INDEXABLE=true \
 npm run build    # 결과물: out/
 ```

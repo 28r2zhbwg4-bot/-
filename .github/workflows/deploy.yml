@@ -36,8 +36,8 @@ jobs:
       - name: Build static export
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /hookdabal
-          NEXT_PUBLIC_APP_URL: https://28r2zhbwg4-bot.github.io/hookdabal
+          NEXT_PUBLIC_BASE_PATH: /-
+          NEXT_PUBLIC_APP_URL: https://28r2zhbwg4-bot.github.io/-
           SKIP_ENV_VALIDATION: '1'
           POLSIA_STATIC_CHECK: '1'
           SEO_INDEXABLE: 'true'

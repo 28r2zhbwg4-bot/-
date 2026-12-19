@@ -54,7 +54,7 @@ export const userNextConfig: NextConfig = {
   // Static export for GitHub Pages hosting (no Node server / API routes).
   output: 'export',
   trailingSlash: true,
-  // GitHub Pages project sites live under /<repo>/. Set NEXT_PUBLIC_BASE_PATH=/hookdabal
+  // GitHub Pages project sites live under /<repo>/. Set NEXT_PUBLIC_BASE_PATH=/[repo]
   // at build time (empty/unset for a custom domain or user site).
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
   // Use forked child processes instead of worker threads for build workers
