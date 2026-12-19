@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[39756,["/-/_next/static/chunks/01xlw8hd842-c.js","/-/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+3:I[37457,["/-/_next/static/chunks/01xlw8hd842-c.js","/-/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:I[22016,["/-/_next/static/chunks/0cxv869a3v~6m.js","/-/_next/static/chunks/06jgnjfslwjr3.js","/-/_next/static/chunks/0.ckvvfy83y8o.js","/-/_next/static/chunks/0y28htj7w95kg.js","/-/_next/static/chunks/0e3~dkrh93oat.js","/-/_next/static/chunks/12_fhpkhj6es0.js"],""]
+5:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"className":"container mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center gap-4 px-6 py-16 text-center","children":[["$","h1",null,{"className":"font-display text-4xl font-semibold tracking-tight","children":"404"}],["$","p",null,{"className":"text-muted-foreground","children":"페이지를 찾을 수 없습니다."}],["$","$L4",null,{"href":"/","className":"text-sm font-medium text-brand-500 underline","children":"홈으로 돌아가기"}]]}],[]]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W5","buildId":"DZYvta7M_SbBJk449iMYK"}

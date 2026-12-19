@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://28r2zhbwg4-bot.github.io/-
+Sitemap: https://28r2zhbwg4-bot.github.io/-/sitemap.xml

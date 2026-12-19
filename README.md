@@ -4,7 +4,7 @@
 
 - 라이브: https://28r2zhbwg4-bot.github.io/-/
 - 프레임워크: Next.js 16 (App Router) + React 19 + Tailwind 4 + shadcn UI
-- 호스팅: GitHub Pages (정적 export, 서버 없음) — `.github/workflows/deploy.yml` 이 `main` 브랜치 푸시마다 `out/`을 배포합니다.
+- 호스팅: GitHub Pages (정적 export, 서버 없음) — `main` 브랜치의 `docs/` 폴더를 Pages 소스로 배포합니다. `docs/`는 `out/` 빌드 결과물을 복사한 것입니다.
 
 ## 이 사이트에서 하는 일
 
@@ -28,9 +28,12 @@ NEXT_PUBLIC_BASE_PATH=/- \
 NEXT_PUBLIC_APP_URL=https://28r2zhbwg4-bot.github.io/- \
 SKIP_ENV_VALIDATION=1 POLSIA_STATIC_CHECK=1 SEO_INDEXABLE=true \
 npm run build    # 결과물: out/
+rm -rf docs && mkdir docs && cp -a out/. docs/   # Pages가 서빙하는 docs/ 갱신
 ```
 
 `next.config.ts`의 정적 export 설정은 `next.user-config.ts`(`output: 'export'`, `basePath`, `trailingSlash`)에 있습니다.
+
+> 참고: GitHub App 토큰에는 `workflows` 권한이 없어 Actions 워크플로 파일을 푸시할 수 없어, 저장소 `docs/` 폴더를 Pages 소스로 쓰는 방식(브랜치 배포)으로 설정했습니다. 나중에 Actions 배포로 바꾸려면 `deploy/github-pages-workflow.yml`을 `.github/workflows/deploy.yml`로 옮겨 푸시하고 Pages 소스를 GitHub Actions로 변경하세요.
 
 ## 참고
 
