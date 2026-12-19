@@ -1,0 +1,18 @@
+// @polsia:user-owned — content submission data model.
+
+model ContentSubmission {
+  id              String   @id @default(cuid())
+  name            String   @default("")
+  contactEmail    String   @default("")
+  contactPhone    String   @default("")
+  channelHandle   String   @default("")
+  sourceVideoUrl  String
+  topic           String
+  targetAudience  String
+  desiredAction   String
+  notes           String   @default("")
+  consent         Boolean  @default(false)
+  createdAt       DateTime @default(now())
+
+  @@index([createdAt])
+}
