@@ -7,7 +7,7 @@ export const siteDescription = '한 편의 전문성을 매달 쓸 수 있는 �
 // Public contact address. Shown in the footer and used as the recipient of the
 // email fallback when the online submission endpoint is unavailable. Change
 // this one constant to switch the address across the whole site.
-export const contactEmail = 'jdh975321@gmail.com';
+export const contactEmail = 'hookdabal.official@gmail.com';
 
 // PWA + social-share colors. HEX only (the oklch() tokens in globals.css aren't
 // readable here) — set to match your brand seed.

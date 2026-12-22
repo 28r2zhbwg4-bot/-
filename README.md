@@ -10,7 +10,7 @@
 
 - 무료 샘플 오퍼(롱폼 1편 → 숏폼 3편, 5영업일 내 전달, 선착순 10곳, 약정 없음)와 런치 요금제 3단계(스타터·그로스·프로) 안내
 - 콘텐츠 접수 폼: 이름/채널명, 회신 이메일(필수), 연락처·SNS/채널 핸들(선택), 원본 영상 링크, 주제, 대상 고객, 원하는 행동, 참고사항, 정보 사용 동의(필수)
-- 폼 전송: [FormSubmit](https://formsubmit.co/) AJAX(`https://formsubmit.co/ajax/jdh975321@gmail.com`)로 접수 내용을 이메일로 전달합니다. 온라인 전송이 막히면 같은 내용이 채워진 `mailto:jdh975321@gmail.com` 링크로 이메일 앱을 열어 보낼 수 있습니다.
+- 폼 전송: [FormSubmit](https://formsubmit.co/) AJAX(`https://formsubmit.co/ajax/hookdabal.official@gmail.com`)로 접수 내용을 이메일로 전달합니다. 온라인 전송이 막히면 같은 내용이 채워진 `mailto:hookdabal.official@gmail.com` 링크로 이메일 앱을 열어 보낼 수 있습니다.
 
 ## 로컬 개발
 
